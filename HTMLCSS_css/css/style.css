@@ -1,0 +1,221 @@
+body{
+    padding-bottom: 50px;
+}
+h3{
+    color: green;
+}
+
+.paragraph{
+    background-color: black;
+    color: aqua;
+    padding: 5px;
+}
+
+#exclusive-title{
+    background-color: red;
+    color: green;
+}
+
+/*ordem das regras*/
+h2{
+    border-bottom: 3px solid red;
+}
+
+.titulo{
+    border-bottom: 3px solid blue;
+}
+
+#algum-titulo{
+    border-bottom: 4px solid green;
+}
+
+/* largura e altura */
+.height-width{
+    height: 200px;
+    width: 100px;
+    background-color: red;
+}
+
+.height-width2{
+    height: 300px;
+    background-color: #333;
+}
+
+.without-padding, .padding{
+    background-color:black;
+    color: white;
+}
+
+.padding{
+    background-color: black;
+    padding: 20px;
+}
+
+.padding-individual{
+    background-color: black;
+    color: aliceblue;
+    padding-top: 5px;
+    padding-left: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+}
+
+/*shorthand padding*/
+.shorthand-padding{
+    background-color: #333;
+    padding: 6px 12px 18px 24px;
+}
+
+.shorthand-padding2{
+    background-color: aliceblue;
+    padding: 10px 20px; /*css entende que 10 pixel na vertical e 20 pixel na horizontal*/
+}
+
+/*padding com widht*/
+/*desta forma nao estou mantendo o tamanho do conteudo pois estou com 400px + 50 vert e 50 hori px
+do conteudo somando 500 px de conteudo alterando o tamanho original no conteudo*/
+.width-border-box{ 
+    background-color: #333;
+      color:white;
+    width: 400px;
+    padding: 50px;
+}
+
+.borde-box{ /*com o border box eu mantenho o meu width original do conteudo*/
+       background-color: #d30101;
+      color:white;
+    width: 400px;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+/*Borda individual*/
+.border-left{
+    border-left: 3px solid red ;
+    background-color: #333;
+    padding: 20px;
+}
+
+.bordeer-bottom{
+    border-bottom: 3px double #d30101;
+    background-color: #333;
+    box-sizing: 20fpx;
+}
+
+/* POSITIONS*/
+
+.static{
+    position: static;
+    background-color: #391;
+    color: white;
+    width: 100px;
+    height: 100px;
+}
+
+/* relative*/
+
+.relative{
+      position: relative;
+    background-color: #391;
+    color: white;
+    width: 100px;
+    height: 100px;
+    top: 40px;
+    left: 30px
+}
+
+.absolute{
+        position: absolute;
+    background-color: #391;
+    color: white;
+    width: 100px;
+    height: 100px;
+    top: 2px;
+    right: 2px;
+}
+
+
+/* ativando o relative dentro do container eu consigo manipular melhor forma o absolute*/
+
+.relative-container{
+    width: 300px;
+    height: 300px;
+    border: 1px solid red;
+    margin-top: 120px;
+    position: relative;
+}
+
+.absolute1, .absolute2{
+    width: 50px;
+    height: 50;
+    background-color: #422;
+    position: absolute;
+}
+
+.abosolute1{
+    bottom: 10px;
+    right: 10px;
+}
+.abosolute2{
+    top: 10px;
+    left: 10px;
+}
+
+/*fixed*/
+.fixed{
+     width: 100px;
+    height: 100px;
+    background-color: #852;
+    border: 1px solid blue;
+    margin-top: 120px;
+    position: relative;
+    top: 50px;
+    right: 100px;
+
+}
+
+/*stick*/
+.stick{
+         width: 100px;
+    height: 100px;
+    background-color: #852;
+    border: 1px solid blue;
+    margin-top: 120px;
+    position: sticky;
+    top: 10px;
+
+    /*parecido com um menu que desce junto a tela*/ 
+}
+
+/*z-index*/
+.absolute3,
+ .absolute4,
+    .abosolute5{
+    width: 50px;
+    height: 50;
+    background-color: #123;
+    position: absolute;
+}
+
+.absolute3{
+    top: 0;
+    left: 0;
+    z-index: 3;
+}
+
+.absolute4{
+    top: 10px;
+    left: 10px;
+    background-color: #246;
+    z-index: 2;
+}
+
+.absolute5{
+    top: 40px;
+    left: 40px;
+    background-color: #453;
+    z-index: 1;
+}
+/*colocando o z-index no absolute consigo determinar a ordem de exibiçao qual sera o conteudoi
+que estara na frente e o conteudo que vai ficar atras0*/
+

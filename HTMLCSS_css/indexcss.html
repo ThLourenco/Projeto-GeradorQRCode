@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: aqua;
+            font-size: 20px;
+        }
+    </style>
+
+<!-- 4 - External CSS-->
+<!-- Cascading Style sheets-->
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <!-- 1 - INline css-->
+     <h1 style="color: red;">mudar cor com o INline</h1>
+     <h1 style="color: blue;">mudar cor com o INline</h1>
+    
+     <!-- 2 - muiltiplas regras-->
+    <h1 style = "color: purple; font-size:  50 px; border-bottom: 1px solid blue;"> texto giga</h1>
+
+    <!-- 3 - Internal css-->
+     <p>eu fui estilizado pelo internal</p>
+     <p>mais um</p>
+     <p> e masi outro</p>
+
+     <!-- 4 - External css-->
+      <h3> meu titulo verde</h3>
+
+    <!-- 8 classes -->
+     <p class="paragraph">Algum texto</p>
+     <p class="paragraph">Algum texto 2 </p>
+     <p class="paragraph">Algum texto 3 </p>
+
+     <!-- 9 ids -->
+      <h1 id="exclusive-title">Este é um titulo com id</h1>
+
+      <!-- Ordem de seletrores-->
+       <!-- "ordem" = id > class > seletor de tag -->
+        <h2 id="algum-titulo" class="titulo"> algum texto</h2>
+        <h2 class="titulo"> algum texto 2</h2>
+        <h2 > algum texto 3</h2>
+
+        <!-- conseito de box model-->
+         <!-- Margin, border, padding e conteudo (400x400)-->
+          <!-- Largura e altura-->
+           <div class="height-width"></div>
+           <div class="height-width2"></div>
+
+        <!-- padding-->
+         <div class="without-padding">este nao tem padding</div>
+         <div class="padding">este tem padding</div>
+         <!--padding individual do conteudo (customizado os lados)-->
+         <P class="padding individual"> este conteudo tem padding individual</P>
+
+        <!-- shorthand padding-->
+        <p class="shorthand-padding">algum texto</p> 
+        <p class="shorthand-padding2">algum texto</p> 
+
+        <!-- padding com width-->
+         <div class="width-border-box">
+            <p> algum conteudo</p>
+         </div>
+        <div class="border-box">
+            <p> algum conteudo</p>
+        </div>
+
+        <!--borda individuais-->
+        <p calss="border-left">borda na esquerda</p>
+        <p calss="border-bottom">borda em baixo</p>
+
+    <!-- positions -->
+
+    <!-- Static - fal,or static na positon nao faz nada com o elemento, valor padrao,
+     ou seja todo elemento tem este tipo de valor -->
+
+     <div class="static">
+        <span>eu sou static</span>
+     </div>
+
+     <!-- position ralative-->
+      <!-- relative com a position configurada como realtive temos mais possibilidades que static;
+       Agora as regras top, left, right e bottom, movem o elemento pela tela-->
+       <!--Tem um problema que pode ficar em cima de outros itens-->
+
+    <div class="relative">
+        <span>Eu sou relativo </span>
+    </div>
+
+    <p>EU SOU UM PARAGRAFO</p>
+    <!--Positoon absolute-->
+    <!--Com o valor de absolute em position, o elemento pode ser movido pela tela toda, ou seja
+    esta regra tambem é afetada por top, left, right e bottom-->
+     <!--Tem um problema que pode ficar em cima de outros itens-->
+
+    <div class="aboslute">
+        <span>Eu sou absolute</span>
+    </div>
+
+    <p>EU SOU UM PARAGRAFO</p>
+
+    <!--Relative absolute -->
+    <!-- Podemos resolver o problema de absolute com relative
+     Um elemente com positon absolute é ligado ao elemento mais proximo com posiçao relativa, se nao ele é ligado ao body-->
+
+     <div class="relative-container">
+        <div class="absolute 1"></div>
+        <div class="absolute 2"></div>
+     </div>
+
+     <!--fixed-->
+     <!--elemento fixo na tela-->
+     <div class="fixed">
+        <span>eu sou fixo</span>
+     </div>
+
+     <!-- position sitcky-->
+      <!-- sticky tambem faz o elemento fica fixo na tela, mas tem m outro comportamento, quando o elemento volta para 
+       a sua posiçao original ele se comporta como relative-->
+       <div class="stick">
+        <span>eu sou stick</span>
+       </div>
+
+    <!--z - index-->
+    <!--se termos dois elementos com a mesmas posiçoes ou se eles colidem na pagina, podemos escolher qual sera exibido-->
+    <div class="relative-container">
+        <div class="absolute 3"></div>
+        <div class="absolute 4"></div>
+        <div class="absolute 5"></div>
+    </div>
+</body>
+</html>

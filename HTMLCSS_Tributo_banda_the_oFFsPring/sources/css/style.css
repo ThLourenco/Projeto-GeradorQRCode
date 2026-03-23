@@ -1,0 +1,90 @@
+html{
+    font-family: Helvetica;
+    background-color: #ddd;
+}
+
+.container{
+    max-width: 1100px;
+    background-color: #fff;
+    position: relative;
+    margin: 50px auto; /*centralzar o container com 50 px na vert e auto na hor*/
+    padding: 20px 50px;
+}
+
+img{
+    max-width: 100%;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.header{
+    text-align: center;
+}
+
+.main-title{
+    font-size: 40px;
+}
+
+.main-paragraph{
+    font-style: italic;
+}
+
+/*imagem destaque*/
+.featured-image{
+    text-align: center;
+    margin-top: 30px;
+}
+
+/*Biografia*/
+
+.biography-container{
+    padding: 25px 0; /*o 0 eu ja tenho o espaçamento na lateral caso eu coloque pode mudar o alinhamento
+    com o resto do projeto*/
+    margin: 25px 0;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;
+}
+
+/*quotes "sitaçoes"*/
+
+.quotes-container{
+    background-color: #ddd;
+    padding: 30px;
+}
+
+.quotes-container blockquote{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.quotes-container p{
+    font-style: italic;
+}
+
+/*curiosidade*/
+.curiosities-container{
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;
+}
+
+.curiosities-container blockquote{
+    font-weight: bold;
+    font-size: 30px;
+
+}
+
+.curiosities-container li{
+    height: 30px;
+}
+
+/*imagem bold*/
+.img-bold{
+    margin-top: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+

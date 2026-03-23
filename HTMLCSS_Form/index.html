@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Formularios</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h2>Formularios HTMl</h2>
+    <!--podemos ter action:"/enviar/formulario" ou action:"enviar.php"-->
+    <form action="register.php" method="get"><!--no html só tem GET ou POST (GET receber dados - POST enviar dados)-->
+        <div>
+        <label>Nome:</label> <!-- serve para criar um rótulo descritivo para um campo de formulário,-->>
+        <input type="text"/>
+        </div>
+        <!--atributo name-->
+        <div>
+            <label>Idade:</label>
+            <input type="text" name="age"/>
+            <!--
+            Identificar e acessar dados no servidor: Quando um formulário é enviado,
+             o atributo name é usado como a chave (nome da variável) para o valor
+              inserido naquele campo específico. Por exemplo, se você tem 
+              <input type="text" name="usuario"> e o usuário digita "João",
+             o servidor receberá os dados como usuario=João.-->
+
+             <!--atributo label-->
+             <div>
+                <label for="age">Idade:</label>
+             <input type="text" name="agefor"/>
+             </div>
+        
+            <!--atributo selec-->
+            <!--O value estará em cada  uma das options, e é isso que recebemos no lado do serviodr-->  
+            <div>
+                <label for="job">Seleciona sua profissão:</label>
+                <select name="job">
+                    <option value="programador">Programador</option> <!--podemos usar dentro do value mininusco e na descriçao da forma com letra maiuscula-->
+                    <option value="tester">Tester/QA</option>
+                    <option value="devops">DevOps</option>
+                </select>         
+            </div>
+
+            <!--atributo selected-->
+            <!--Podemos iniciar o nosso input de select com uma opsçao selecionada-->
+            <div>
+                <label for="contract">Voce leu os termos de contrato?</label>
+                <select name="contract">
+                    <option value="sim">Sim</option>
+                    <option value="não" selected>Não</option>
+                </select>
+            </div>
+
+            <!-- multiplas seleçoes-->
+             <!--podemos criar um select que nos permite mais de uma option selecionada
+             interessante quando queremos aceitar um ou mais dados-->
+             <div>
+                <label for="items">items de mercados</label>
+                <select name="items" multiple>
+                    <option value="pera">Pera</option>
+                    <option value="arroz">Arroz</option>
+                    <option value="feijao">Feijão</option>
+                    <option value="milho">Milho</option>
+                </select>
+             </div>
+
+             <!--text area-->
+             <!--A tag textarea é semelhant ao input text, podemos utilizar para texto maiores-->
+             <div>
+                <label for="coment">Deixe o seu comentario:</label>
+                <textarea name="coment"></textarea> <!-- atributos de tamanhos como cols e rows estilzamos no css-->
+             </div>
+             
+             <!-- fieldset e legend-->
+              <!--fieldset é uma tag para agrupar inputs
+              e Legends é como uma label(rotulo) que descreve inputs agrupados-->
+              <!--estamos utilizando o for para linkar o atributo com a label porem agora vamos utilziar o fielset-->
+              <div>
+                <fieldset>
+                    <legend>Preencha as suas informaçoes</legend>
+                    <label name="firstname">Nome</label>
+                    <input  type="text" name="firstname"/>
+                    <label name="lastname">SobreNome</label>
+                    <input type="text" name="lastname"/>
+                </fieldset>
+              </div>
+
+              <!--datalist-->
+              <!--Datalist é como um select, porem com um autocomplete
+              podemos pesquisar possiveis valores para preencher o input-->
+              <div>
+                <label name="flavor">Escolha seu sabor:</label>
+                <input type="text" list="flavors" name="flavor"/>
+                <datalist id="flavors"> <!--neste caso o value é oque vai aparece para a pessoa no site-->
+                    <option value="Cereja"></option>
+                    <option value="Morango"></option>
+                    <option value="Abacaxi"></option>
+                </datalist>
+              </div>
+             
+              <!--imput para senha-->
+              <div>
+                <label for="password">Digite sua senha:</label>
+                <input type="password" name="password"/>
+              </div>
+
+              <!-- input radio-->
+               <!-- input utilizado para selecionar apenas uma opçao de varias possibilidades-->
+                <div>
+                    <label for="forcarmodel">Escolha o modelo do seu carro:</label>
+                    <div class="radio">
+                        <input type="radio" value="bmw" name="forcarmodel">
+                        <label for="bmw">BMW</label>
+                    </div>
+                    <div class="radio">
+                        <input type="radio" value="ferrari" name="forcarmodel">
+                        <label for="ferrari">Ferrari</label>
+                    </div>
+                    <div class="radio">
+                        <input type="radio" value="ranault" name="forcarmodel">
+                        <label for="ranault">Renault</label>
+                    </div>
+                </div>
+
+                <!--input checkbox-->
+                <div>
+                    <label for="optionals">Opcionais carro:</label>
+                    <div class="radio">
+                        <input type="checkbox" name="optionais[]" value="big_tires"/>
+                        <label for="big_tires">Pneus Grande</label>
+                    </div>
+                        <div class="radio">
+                        <input type="checkbox" name="optionais[]" value="medio_tires"/>
+                        <label for="medio_tires">Pneus Medios</label>
+                    </div>
+                </div>
+
+                <!-- input de datas-->
+                 <div>
+                 <label for="brithday">Data de  nascimento:</label>
+                <input type="date" name="birthday">
+                </div>
+
+                <!-- input para aqrquivos (files)-->
+                 <div>
+                    <label for="image">Insira a sua imagem</label>
+                    <input type="file" name="imagem">
+                 </div>
+
+                 <!--input para numeros-->
+                 <div>
+                    <labe for="salary">Quanto voce ganha no seu emprego atual?</labe>
+                    <input type="number" name="salary">
+                 </div>
+
+                 <!--Input para e-mails-->
+                 <div>
+                    <label for="emial">Digite o seu e-mail</label>
+                    <input type="email" name="email">
+                 </div>
+
+                 <!--Atributo value-->
+                 <!--com o value eu deixo o campo ja preenchido-->
+                 <div>
+                    <label for="value">Digite algum valor:</label>
+                    <input type="text" value="o meu valor é este" name="value">
+                 </div>
+
+                 <!--atributo disabled-->
+                 <!--mesmo se tiver no input do value nao sera enviado para o back end-->
+                 <div>
+                    <p>tente mudar o valor</p>
+                    <input type="text" value="nao precisa preencher" disabled/>
+                 </div>
+
+                 <!-- atributo placeholder-->
+                <!--com o atributo placeholder podemos adicionar dicas para os usuarios do sistema -->
+                 <div>
+                    <labe for="currentJob">Digite a sua profisao</label>
+                    <input type="text" name="currentjob" placeholder="no que voce esta trabalhando agora"/>
+                 </div>
+
+                 <!--atributo required-->
+                 <!--o atributo required força o preenchimento de algum campo-->
+                 <div>
+                    <label for="birtheyer">Amp masco,emtp:</label>
+                    <input type="text" placeholder="Digite o ano em que voce nasceu" required/>
+                 </div>
+
+
+              <!--reiniciando o formulario-->
+              <!--reinicando todos os dados do forms-->
+              <div>
+                <input type="reset" value="limpar"/>
+              </div>
+
+             <!--envio de form-->
+             <div>
+                <input type="submit" value="Enviar">
+             </div>
+    
+            
+        </div>
+    </form>
+</body>
+</html>
